@@ -152,7 +152,16 @@
       animation: fadeIn 0.2s ease-out forwards;
     }
   </style>
-</head>
+</head><link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2563eb">
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('sw.js');
+    });
+  }
+</script>
+
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200">
 
   <!-- Toast Notification Container -->
